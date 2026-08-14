@@ -4,18 +4,18 @@ My agent skills for doing real engineering — small, composable, and model-agno
 
 ## Installation
 
-Copy the skills you want into your local harness:
+Install any (or all) skills with the [skills.sh](https://skills.sh) CLI:
+
+```bash
+npx skills@latest add DannyAziz/skills
+```
+
+Pick the skills you want and which agents to install them on. It copies the skills into your repo as files you own and can edit; pull the latest when you want them with `npx skills update`.
+
+For maintainers of this repo only — symlink every skill into the local harness skill directories so `git pull` keeps installed skills current:
 
 ```bash
 ./scripts/link-skills.sh
-```
-
-This symlinks every skill from `skills/` into `~/.claude/skills` and `~/.agents/skills`, so a `git pull` keeps installed skills current. Re-run it after adding, removing, or renaming a skill.
-
-To install into a project instead (files you own and can edit):
-
-```bash
-npx skills@latest add <you>/skills
 ```
 
 ## Productivity
